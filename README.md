@@ -16,3 +16,5 @@ Analyzed a multi-year retail dataset (2014–2017) containing **$2.27M in sales*
 *   **Pricing:** Eliminate ineffective blanket discounts and reallocate marketing spend toward loyalty programs for high-margin segments.
 *   **Product Strategy:** Scale back marketing investment in Furniture and prioritize Technology and Office Supplies.
 *   **Regional Focus:** Prioritize expansion in the West region (highest margin) while conducting an urgent operational audit in the Central region (lowest margin).
+
+ **[Click here to view the full PDF Report](superstore_analysis.pdf)**
